@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>DALTUDTXD Addin Ten De Tai</Name>
+		<Assembly> DALTUDTXD\DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH3.dll</Assembly>
+		<AddInId>ECC9CE31-50F4-48A8-841B-2E7DAEA91334</AddInId>
+		<FullClassName>DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH3.MenuRibbon</FullClassName>
+		<VendorId>hainv1@huce.edu.vn</VendorId>
+		<VendorDescription>HUCE DAI HOC XAY DUNG HA NOI</VendorDescription>
+	</AddIn>
+</RevitAddIns>

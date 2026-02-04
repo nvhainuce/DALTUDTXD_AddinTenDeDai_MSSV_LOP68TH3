@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+<ItemGroup>
+	<FrameworkReference Include="Microsoft.WindowsDesktop.App" />
+</ItemGroup>
+  <ItemGroup>
+    <Folder Include="Assets\Icons\" />
+    <Folder Include="Assets\Images\" />
+    <Folder Include="Models\" />
+    <Folder Include="ViewModels\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>C:\Program Files\Autodesk\Revit 2026\RevitAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>C:\Program Files\Autodesk\Revit 2026\RevitAPIUI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
+    <Exec Command="set ADDIN_DIR=C:\ProgramData\Autodesk\Revit\Addins\2026\DALTUDTXD&#xD;&#xA;&#xD;&#xA;if not exist &quot;%25ADDIN_DIR%25&quot; mkdir &quot;%25ADDIN_DIR%25&quot;&#xD;&#xA;&#xD;&#xA;copy &quot;$(TargetPath)&quot; &quot;%25ADDIN_DIR%25&quot; /Y&#xD;&#xA;&#xD;&#xA;copy &quot;$(ProjectDir)DALTUDTXD_AddinTenDeTai.addin&quot; &quot;C:\ProgramData\Autodesk\Revit\Addins\2026\&quot; /Y&#xD;&#xA;&#xD;&#xA;xcopy &quot;$(ProjectDir)Assets&quot; &quot;%25ADDIN_DIR%25\Assets&quot; /E /I /Y&#xD;&#xA;" />
+  </Target>
+
+</Project>

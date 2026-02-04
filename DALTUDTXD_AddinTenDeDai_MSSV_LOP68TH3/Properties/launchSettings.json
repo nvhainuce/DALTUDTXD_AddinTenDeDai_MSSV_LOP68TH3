@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "DALTUDTXD_AddinTenDeDai_MSSV_LOP68TH3": {
+      "commandName": "Project"
+    },
+    "Debug Revit 2026": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\Autodesk\\Revit 2026\\Revit.exe"
+    }
+  }
+}
